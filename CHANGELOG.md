@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.2
+
+- `amazon-listing-audit`: the bullet-scoring rubric matches the audit's scorer — one length penalty band, scores
+  never below 1, the tier from the average of scored bullets only, a Critical/Weak tier reported as a warning (not a
+  suppression risk), and "Not scored" only when no bullet is in a supported language.
+
 ## 2.1.1
 
 - `amazon-listing-audit`: bullet scoring is spelled out (1–5 per bullet, Critical/Weak/Fair/Good bands), and
