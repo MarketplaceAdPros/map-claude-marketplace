@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.1
+
+- `amazon-listing-audit`: bullet scoring is spelled out (1–5 per bullet, Critical/Weak/Fair/Good bands), and
+  bullets in German, French, Italian and Spanish are scored; other languages are reported as "Not scored".
+- Marketplace description no longer says "Official".
+
 ## 2.1.0
 
 - **Upload a report or connect.** Ten skills now open with a short section that picks the mode: connected

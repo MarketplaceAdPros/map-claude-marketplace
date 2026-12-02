@@ -57,6 +57,10 @@ Amazon's Alexa for Shopping (formerly Rufus) is the AI shopping assistant that r
 
 Relevant checks: `rufus-bullets`, `bullet-formatting`, `bullet-prohibited-content`, `long-titles`.
 
+Scoring (per bullet, 1–5): start at 1; +1 each for answering question 1, 2 and 3; +1 for a concrete specific (a measurement, dimensions like `70×50`, a temperature, a percentage, a duration); −2 under 50 characters, −1 under 100 or over 500; −1 each for vague marketing, a comma-separated feature dump, or more than 30% ALL-CAPS words (uppercase lead-ins count). Average < 2 = Critical, < 3 = Weak, < 4 = Fair, else Good.
+
+Bullets are read in their own language: English, German, French, Italian and Spanish are scored. Bullets in any other language are reported as "Not scored" rather than failing — don't tell the user those bullets are weak.
+
 When the user asks for Alexa for Shopping scoring, use `include_listing_data=true` so you can show the actual bullet text alongside each score and propose a rewrite. A score without the source text is useless to the user.
 
 ### Hijacking & content security
