@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.3
+
+- README: new "What the server's tools can do" section saying in plain words which tools send, publish to Amazon,
+  delete, lead to Amazon charges or change access, and which need write access.
+- `experiments`: an experiment's changes are no longer called its "plan", so the skill can't be read as changing a
+  paid plan; starting an experiment changes nothing in Amazon and has no cost.
+- `amazon-title-optimizer`: the 14-day *Review Listings Changes* window comes before Amazon's rewrite goes live; the
+  Item Highlight is searchable and shows only when the title is under 75 characters (aim for 74 or fewer).
+- `wasted-ad-spend-dashboard`: Sponsored Products negatives are exact or phrase only (no negative broad), and ASIN
+  search terms are negated as product targets, not keywords.
+
 ## 2.1.2
 
 - `amazon-listing-audit`: the bullet-scoring rubric matches the audit's scorer — one length penalty band, scores
