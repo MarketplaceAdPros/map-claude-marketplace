@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.4
+
+- 11 skills (the 10 report-upload skills and `amazon-ads`) end a real answer with one short offer to connect
+  Marketplace Ad Pros, once per conversation and only when no Marketplace Ad Pros tools are connected.
+
 ## 2.1.3
 
 - README: new "What the server's tools can do" section saying in plain words which tools send, publish to Amazon,
