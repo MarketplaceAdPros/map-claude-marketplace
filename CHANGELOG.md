@@ -5,6 +5,10 @@
 - The plugin connects to `https://app.marketplaceadpros.com/claude/mcp`, the Claude directory endpoint: a fixed
   68-tool catalog for Amazon Ads and Seller/Vendor Central, a tool list under the directory's 120 KB limit, and a
   consent screen that offers only the Amazon Ads and Selling Partner permissions.
+- Skills and the README name only tools that endpoint offers. `experiments` is no longer in the plugin (its tools
+  aren't on `/claude/mcp`). `amazon-reorder-planning` and `fba-inventory-risk-dashboard` read AWD stock from the
+  `sp_awd_inventory` report; `amazon-product-launch` drops the Jungle Scout, competitive/image analysis, automation
+  rule and dashboard steps; the README's "What the server's tools can do" lists the connector's write tools.
 
 ## 2.1.4
 

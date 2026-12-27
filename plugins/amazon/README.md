@@ -9,7 +9,7 @@ Ask "what's my ACoS this month?", "which search terms are wasting spend?" or "wh
 - A [Marketplace Ad Pros](https://marketplaceadpros.com/?ref=claude-plugin-directory) account with an Amazon Advertising and/or Amazon Selling Partner (Seller Central or Vendor Central) account connected. Connecting your accounts is free; using the tools needs a paid plan. A $20 two-week trial gives full access. See [plans](https://marketplaceadpros.com/plans/?ref=claude-plugin-directory).
 - The first time Claude uses a Marketplace Ad Pros tool, you sign in to Marketplace Ad Pros and approve access. The connection uses OAuth, so you never paste API keys or passwords into Claude.
 
-Some skills use features that depend on your plan or on optional integrations, such as Selling Partner data, Amazon DSP, AMC, experiments or Jungle Scout. When a tool isn't available on your account, the skill says so and works with what you have.
+Some skills use features that depend on your plan or on optional integrations, such as Selling Partner data, Amazon DSP or AMC. When a tool isn't available on your account, the skill says so and works with what you have.
 
 ## Install
 
@@ -32,7 +32,6 @@ In Claude, add **Marketplace Ad Pros for Amazon** from the plugin directory. In 
 | `amazon-reorder-planning` | Reorder plans, replenishment recommendations and PO drafts for FBA, AWD and Vendor Central |
 | `amazon-seller-central` | Seller and Vendor Central insights: sales, traffic, inventory, fees, search query performance |
 | `amazon-title-optimizer` | Rewrite product titles to fit Amazon's 75-character limit without losing the words that sell |
-| `experiments` | Run Marketplace Ad Pros optimization experiments: review proposals, apply changes and log results |
 | `fba-inventory-risk-dashboard` | Live FBA stockout-risk check, rendered as an interactive dashboard |
 | `search-term-harvest-dashboard` | Find converting search terms to promote to exact match, rendered as an interactive dashboard |
 | `wasted-ad-spend-dashboard` | Find search terms spending without sales, rendered as an interactive dashboard |
@@ -57,14 +56,14 @@ Claude picks the right skill from your question. In Claude Code you can also cal
 
 ## What the server's tools can do
 
-Read tools only look at your data. The tools below act on your behalf. Tools that send email or review requests, publish to Amazon, delete Amazon resources or lead to Amazon charges are listed only if you grant write access when you sign in. Tools that only change your Marketplace Ad Pros workspace, such as support tickets, saved queries, dashboards, experiments and asset uploads, are always listed. In plain words:
+Read tools only look at your data. The tools below act on your behalf. Tools that send review requests, publish to Amazon or delete Amazon resources are listed only if you grant write access when you sign in. Tools that only change your Marketplace Ad Pros workspace, such as support tickets and asset uploads, are always listed. In plain words:
 
-- **Send.** Email you a notification now (`run_notification`), and save scheduled notifications that email you later (`set_notification`). Send Amazon's own "Request a Review" email to the buyer of one of your orders (`request_review`). Send a support ticket or a reply to the Marketplace Ad Pros team (`submit_ticket`, `reply_to_ticket`).
-- **Publish to Amazon.** Create and update Amazon Ads campaigns, ad groups, ads, keywords, negative keywords, targets, bids and budgets (`create_resources`, `update_resources`). Create listings and offers, and update listing text and images (`create_listing`, `create_listing_offer`, `update_listing`, `update_listing_images`). Apply the keyword changes an automation rule proposed, once you approve them (`approve_automation_rule_run`).
-- **Delete or remove.** Delete or archive Amazon Ads resources (`delete_resources`). Remove Marketplace Ad Pros items: automation rules, dashboard widgets, tracked search terms and their brand links (`delete_automation_rule`, `remove_query_from_dashboard`, `delete_tracked_search_term`, `remove_search_term_brand`). Cancel a draft FBA inbound shipment or a Multi-Channel Fulfillment order (`cancel_fba_inbound_plan`, `manage_mcf_order`).
-- **Cost money on Amazon.** No tool charges you through Marketplace Ad Pros, changes your Marketplace Ad Pros plan or subscription, or moves money. Some Amazon changes lead to charges that Amazon bills you. Campaign budgets and bids set your ad spend. A Multi-Channel Fulfillment order (`manage_mcf_order`) carries Amazon's fulfillment fee, and if you set a maximum fee, the tool refuses the order when Amazon's quote is higher. An FBA inbound shipment (`create_fba_inbound_plan`) is created as a free draft; you choose the fee-bearing steps, such as the carrier, yourself in Seller Central. Cancelling a shipment that already has a confirmed carrier can carry an Amazon fee, and cancelling a shipment or an order requires an explicit confirmation.
-- **Change access.** Attach or detach advertisers on your Amazon Marketing Cloud instance, which starts or stops AMC collecting their data (`manage_amc_instance_advertisers`). No tool grants another person access to your Marketplace Ad Pros or Amazon accounts.
-- **Organize your Marketplace Ad Pros workspace.** Create brands and assign ad accounts to them, save analyst queries and dashboard widgets, create and edit automation rules and experiments, track search terms, set which ASINs lead Search Query Performance collection, and upload images, videos and PDFs to your asset library.
+- **Send.** Send Amazon's own "Request a Review" email to the buyer of one of your orders (`request_review`). Send a support ticket or a reply to the Marketplace Ad Pros team (`submit_ticket`, `reply_to_ticket`).
+- **Publish to Amazon.** Create and update Amazon Ads campaigns, ad groups, ads, keywords, negative keywords, targets, bids and budgets (`create_resources`, `update_resources`). Create listings and update listing text and images (`create_listing`, `update_listing`, `update_listing_images`). Create, edit and submit A+ content (`manage_aplus_content`).
+- **Delete or remove.** Delete or archive Amazon Ads resources (`delete_resources`).
+- **Cost money on Amazon.** No tool charges you through Marketplace Ad Pros, changes your Marketplace Ad Pros plan or subscription, or moves money. Campaign budgets and bids you set are ad spend that Amazon bills you.
+- **Change access.** No tool grants another person access to your Marketplace Ad Pros or Amazon accounts, or changes which data Amazon shares.
+- **Organize your Marketplace Ad Pros workspace.** Upload images, videos and PDFs to your asset library (`upload_creative_asset`).
 
 ## Support
 

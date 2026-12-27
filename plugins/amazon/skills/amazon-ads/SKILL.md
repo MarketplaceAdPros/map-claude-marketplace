@@ -122,7 +122,6 @@ SELF-SERVICE seat attached to an ordinary seller/vendor ads account with no agen
 | `get_amazon_ads_account_recs` | General optimization opportunities across bid, budget, targeting |
 | `get_amazon_ads_ad_group_bid_recs` | Amazon's recommended bids for targets in a specific ad group |
 | `get_amazon_ads_ad_group_keyword_recs` | New keyword suggestions with impression share data |
-| `get_amazon_ads_campaign_budget_rule_recs` | Upcoming events (Prime Day, holidays) and suggested budget increases |
 | `get_amazon_ads_campaigns_budget_recs` | Check if campaigns are running out of budget with estimated missed opportunities |
 
 ### Native Optimization Rules (Budget & Bid Automation)
@@ -160,8 +159,6 @@ If write access is enabled, you can create and update campaigns, ad groups, keyw
 |------|----------|
 | `get_amazon_ads_product_metadata` | Product details (title, price, BSR, category) for specific ASINs |
 | `list_brands` | See all brands and their profiles |
-| `create_brand` / `assign_profiles_to_brand` | Organize profiles into brands |
-| `get_optimization_guide` | Campaign optimization playbook and strategy guide |
 
 ## Common Workflows
 

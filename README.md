@@ -6,7 +6,7 @@ Official Claude plugins from [Marketplace Ad Pros](https://marketplaceadpros.com
 
 | Plugin | Path | Description |
 |--------|------|-------------|
-| **Marketplace Ad Pros for Amazon** (`marketplace-ad-pros`) | `plugins/amazon/` | Amazon Ads analysis and optimization, Seller/Vendor Central insights, listing audits, inventory and launch playbooks — 13 skills |
+| **Marketplace Ad Pros for Amazon** (`marketplace-ad-pros`) | `plugins/amazon/` | Amazon Ads analysis and optimization, Seller/Vendor Central insights, listing audits, inventory and launch playbooks — 12 skills |
 
 ## Install
 

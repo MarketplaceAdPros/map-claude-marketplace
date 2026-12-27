@@ -26,8 +26,8 @@ Use this guide to launch a new product on Amazon so organic rank **sticks** inst
 
 **Before you start:**
 
-* Some tools named here depend on the account's plan, connected integrations or add-ons (e.g. Jungle Scout, competitive and image analysis, Selling Partner tools). If a tool isn't in your tool list, skip that step, say what it would have added, and continue with what is available.
-* Steps that change the account — `update_listing`, `update_listing_images`, `create_resources`, `create_automation_rule` — are live changes on Amazon. Show the user exactly what you'll create or change and get an explicit yes before each write.
+* Some tools named here depend on the account's plan, connected integrations or add-ons (e.g. Selling Partner tools). If a tool isn't in your tool list, skip that step, say what it would have added, and continue with what is available.
+* Steps that change the account — `update_listing`, `update_listing_images`, `create_resources` — are live changes on Amazon. Show the user exactly what you'll create or change and get an explicit yes before each write.
 
 ## The Shift: Win a Neighborhood, Not a Keyword
 
@@ -42,8 +42,7 @@ So the launch unit has shifted from "win a keyword" to **earn a product neighbor
 Do the research before building any asset. The edge is finding **latent, unspoken need-states** — a cohort the obvious positioning underserves.
 
 * **Demand** — `ask_selling_partner_report_analyst` for Search Query Performance: what shoppers actually search, and where impressions and purchases concentrate.
-* **Category structure** — `get_sp_category_recommendations` and `get_sp_category_refinements` to see how Amazon organizes the space and which refinements matter.
-* **Competitors / substitutes** — `run_competitive_analysis` to map the real substitute set (the ASINs and attributes you compete against, not just keywords).
+* **Competitors / substitutes** — map the real substitute set (the ASINs and attributes you compete against, not just keywords) from `search_selling_partner_catalog` and the SQP queries you share with them.
 * **Voice of customer** — `get_review_topics` (own brand-registered ASINs, sorted by star-rating impact) and `get_review_trends` for the language shoppers use to praise and complain. Complaints often reveal an underserved need-state to wedge into.
 
 **Cadence:** front-loaded, once, before assets. Refresh at the 30- and 60-day marks.
@@ -66,7 +65,7 @@ The PDP is what teaches Amazon the neighborhood. Give it structured evidence in 
 * **Fit** — the need-states and usage occasions it serves. Source from SQP (demand) and review themes (language). This is where most listings are thin.
 * **Proof** — claims, certifications, ratings, and imagery that make the fit credible.
 
-**Build / audit with:** `audit_listings` (Alexa for Shopping bullets, formatting, prohibited-content, long-title checks), `run_product_image_analysis` (does imagery carry fit + proof, not just facts), and `update_listing` / `update_listing_images` to push copy and creative. Lead the title and bullets with the top praised need-states; address the top complaints directly.
+**Build / audit with:** `audit_listings` (Alexa for Shopping bullets, formatting, prohibited-content, long-title checks), and `update_listing` / `update_listing_images` to push copy and creative. Lead the title and bullets with the top praised need-states; address the top complaints directly.
 
 **Launching in several EU marketplaces?** Copy is per marketplace, but images are not: Amazon shares listing images across a seller's EU marketplaces, so `update_listing_images` through one may replace them in all of them. Use one image set that works in every language; country-specific images can only be set in Seller Central (Country-Specific Upload).
 
@@ -79,13 +78,13 @@ Build the campaign structure off the neighborhood, not off a generic keyword dum
 * **Targets** — create ASIN / category / brand targeting with `sp_targets` (via `create_resources`). Because the research is done, you can start with tighter exact-match and product-attribute targets and less broad/auto discovery.
 * **Day-one negatives** — fence the wrong neighborhoods from the start with `sp_negative_keywords` (search terms) and `sp_negative_targets` (ASIN/brand), or campaign-wide via `sp_campaign_negative_keywords` / `sp_campaign_negative_targets`. Don't block everything — keep some controlled auto/broad running for discovery.
 * **Go higher-funnel sooner** — with the contextual research in hand, stand up Sponsored Brands (including video) and Sponsored Display earlier via `sb_campaigns` / `sd_campaigns`, and DSP (`dsp_campaigns`) where you have an agency profile. This cements share of shelf faster.
-* **Keep the negation cadence running** — `create_automation_rule` for ongoing negative harvesting.
+* **Keep the negation cadence running** — harvest negatives from the search term report on a regular schedule.
 
 Once the launch is live, run the ongoing operating system from the **Amazon Ads Optimization** skill (five-pillar framework, bid-to-value, wasted-spend sweeps).
 
 ## Phase 5 — Track Whether It Stuck
 
-* **Organic Share of Voice** — `junglescout_share_of_voice` (requires the Jungle Scout integration; without it, track sponsored + organic placement from Search Query Performance and tracked search terms instead) on the branded and non-branded keyword sets you defined. Sustained SoV after the launch window is the signal the neighborhood held. Consider pinning it to a dashboard (`add_query_to_dashboard`) keyed to the launch date.
+* **Organic Share of Voice** — track sponsored + organic placement from Search Query Performance on the branded and non-branded keyword sets you defined. Sustained SoV after the launch window is the signal the neighborhood held.
 * **Honeymoon awareness** — sellers often see a short early lift (commonly discussed as ~2-4 weeks; duration varies by category, price, traffic, inventory, and conversion). The goal is rank that holds *after* it, so watch organic — not just paid — through weeks 3-8.
 
 ## Common Launch Pitfalls
@@ -100,4 +99,4 @@ You skipped the neighborhood work. Add a day-one negative set (Phase 4), tighten
 Wrong neighborhood, or the PDP doesn't support that query's need-state. Check whether the query belongs to your cluster; if not, negate it. If it does, fix the fit evidence on the PDP.
 
 ### "Sensitive skin" problem — real demand you can't see
-The highest-value need-states are often unspoken. Mine review and Q&A language (`get_review_topics`, `run_competitive_analysis`) for the complaint patterns that reveal an underserved cohort, then position into that open space instead of the crowded obvious one.
+The highest-value need-states are often unspoken. Mine review and Q&A language (`get_review_topics`) for the complaint patterns that reveal an underserved cohort, then position into that open space instead of the crowded obvious one.
