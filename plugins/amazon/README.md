@@ -50,7 +50,7 @@ Claude picks the right skill from your question. In Claude Code you can also cal
 
 ## Data and privacy
 
-- **One network destination.** The plugin connects to a single MCP server, `https://app.marketplaceadpros.com/mcp`, operated by Marketplace Ad Pros. It installs no hooks, scripts or local servers. The three dashboard skills have Claude build an interactive artifact from a bundled template. The template loads no external resources and sends no data anywhere.
+- **One network destination.** The plugin connects to a single MCP server, `https://app.marketplaceadpros.com/claude/mcp`, operated by Marketplace Ad Pros. It installs no hooks, scripts or local servers. The three dashboard skills have Claude build an interactive artifact from a bundled template. The template loads no external resources and sends no data anywhere.
 - **What the server accesses.** With your authorization, Marketplace Ad Pros reads your Amazon Advertising data (campaigns, keywords, targets, reports) and, if connected, Selling Partner data (sales, traffic, orders, inventory, listings) from Amazon's APIs. Tool results you ask for are returned to Claude in your conversation.
 - **Changes to your account.** Some tools make live changes on Amazon or in your Marketplace Ad Pros account. The next section lists them all. They are marked as write actions, and the skills tell Claude to show you each change and get your confirmation first.
 - **How Marketplace Ad Pros handles your data.** See the [privacy policy](https://marketplaceadpros.com/privacy-policy/) and [terms](https://marketplaceadpros.com/terms-and-conditions/). You can disconnect integrations or revoke this plugin's access from your Marketplace Ad Pros account at any time.

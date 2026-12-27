@@ -2,7 +2,7 @@
   "mcpServers": {
     "marketplace-ad-pros": {
       "type": "http",
-      "url": "https://app.marketplaceadpros.com/mcp"
+      "url": "https://app.marketplaceadpros.com/claude/mcp"
     }
   }
 }

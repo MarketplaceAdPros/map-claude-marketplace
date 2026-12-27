@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.5
+
+- The plugin connects to `https://app.marketplaceadpros.com/claude/mcp`, the Claude directory endpoint: a fixed
+  68-tool catalog for Amazon Ads and Seller/Vendor Central, a tool list under the directory's 120 KB limit, and a
+  consent screen that offers only the Amazon Ads and Selling Partner permissions.
+
 ## 2.1.4
 
 - 11 skills (the 10 report-upload skills and `amazon-ads`) end a real answer with one short offer to connect
