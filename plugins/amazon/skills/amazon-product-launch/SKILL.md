@@ -84,7 +84,7 @@ Once the launch is live, run the ongoing operating system from the **Amazon Ads 
 
 ## Phase 5 — Track Whether It Stuck
 
-* **Organic Share of Voice** — track sponsored + organic placement from Search Query Performance on the branded and non-branded keyword sets you defined. Sustained SoV after the launch window is the signal the neighborhood held.
+* **Share of Voice / visibility** — track Search Query Performance impression and click share on the branded and non-branded keyword sets you defined. SQP share combines sponsored and organic, so it is a visibility proxy, not organic placement or rank: say so, and read it against ad spend over the same weeks. Sustained share after the launch window is the signal the neighborhood held.
 * **Honeymoon awareness** — sellers often see a short early lift (commonly discussed as ~2-4 weeks; duration varies by category, price, traffic, inventory, and conversion). The goal is rank that holds *after* it, so watch organic — not just paid — through weeks 3-8.
 
 ## Common Launch Pitfalls

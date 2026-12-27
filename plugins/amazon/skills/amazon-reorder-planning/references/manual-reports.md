@@ -10,7 +10,7 @@ Report layouts and column names vary by Seller Central version, marketplace and 
 
 ## What needs the Marketplace Ad Pros connection
 
-AWD stock and replenishment detail, Vendor Central forecasts and inventory, and replenishment + ad coordination (that needs ad spend by SKU as well). Say so in one line when asked.
+AWD stock, Vendor Central forecasts and inventory, and replenishment + ad coordination (that needs ad spend by SKU as well). Say so in one line when asked.
 
 ## Before any quantity
 

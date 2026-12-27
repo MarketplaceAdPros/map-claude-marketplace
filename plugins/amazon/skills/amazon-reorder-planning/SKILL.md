@@ -66,6 +66,8 @@ Where:
 - `inbound` for FBA = `inbound_working + inbound_shipped + inbound_receiving` from `get_selling_partner_inventory` **plus** AWD `total_inbound_quantity` (inbound to AWD) from the same AWD source. **All three FBA fields matter** — `inbound_working` is units committed to a shipment that hasn't shipped yet; dropping it overstates stockout risk and triggers unnecessary reorders. For Vendor, use `openPurchaseOrderUnits` from `sp_vendor_inventory`.
 - AWD `replenishment_quantity` is AWD→FBA transit, upstream of FBA `inbound_working` — do NOT add it as a separate term; those units surface in FBA inbound once Amazon books the shipment, and adding both double-counts. It's still worth showing as its own column so the user sees stock already moving toward FBA.
 
+An `sp_awd_inventory` snapshot only lands when AWD returns rows, so a seller who emptied AWD can still show their last stock: check the latest `snapshot_date` against the report's freshness, and if it's more than a couple of days old, treat the AWD quantities as unverified, say so, and don't net them out silently.
+
 AWD is a US-only Seller Central program scoped to the whole integration — the same AWD numbers come back regardless of which marketplace account anchors the call, so only fold AWD into the US marketplace plan. If the seller isn't onboarded to AWD there are no `sp_awd_inventory` rows — check it for every FBA plan and drop the AWD terms when there's nothing.
 
 State the formulas in the response so the user can sanity-check. A reorder recommendation without visible math is a black box they can't trust with real money.
